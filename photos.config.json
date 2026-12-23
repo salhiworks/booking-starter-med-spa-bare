@@ -1,0 +1,20 @@
+{
+  "photos": [
+    { "name": "near", "master": "skin3", "ratio": "16:9", "width": 2688, "widths": [900, 1400, 1800, 2688], "quality": 68 },
+    { "name": "near-tall", "master": "skin3", "ratio": "3:4", "width": 1140, "widths": [480, 760, 1140], "quality": 59 },
+    { "name": "far", "master": "portrait", "ratio": "9:16", "width": 1140, "widths": [380, 760, 1140], "quality": 62 },
+    { "name": "serum", "master": "serum", "ratio": "16:9", "width": 2400, "widths": [900, 1400, 2400], "quality": 56 },
+    { "name": "scar", "master": "scar", "ratio": "16:9", "width": 1800, "widths": [700, 1300, 1800], "quality": 48 },
+    { "name": "redness", "master": "redness", "ratio": "16:9", "width": 1800, "widths": [700, 1300, 1800], "quality": 48 },
+    { "name": "marks", "master": "marks", "ratio": "16:9", "width": 1800, "widths": [700, 1300, 1800], "quality": 48 },
+    { "name": "lines", "master": "lines", "ratio": "16:9", "width": 1800, "widths": [700, 1300, 1800], "quality": 42 },
+    { "name": "texture", "master": "texture", "ratio": "16:9", "width": 1800, "widths": [700, 1300, 1800], "quality": 40 },
+    { "name": "hair", "master": "hair", "ratio": "16:9", "width": 1800, "widths": [700, 1300, 1800], "quality": 48 },
+    { "name": "blur", "master": "blur", "ratio": "16:9", "width": 1800, "widths": [700, 1300, 1800], "quality": 66 },
+    { "name": "mirror", "master": "mirror", "ratio": "2:3", "width": 1360, "widths": [480, 900, 1360], "quality": 54 },
+    { "name": "gauze", "master": "gauze", "ratio": "3:4", "width": 1040, "widths": [480, 800, 1040], "quality": 36 },
+    { "name": "street", "master": "street", "ratio": "16:9", "width": 2200, "widths": [900, 1400, 2200], "quality": 50 },
+    { "name": "street-tall", "master": "street", "ratio": "3:4", "width": 1140, "widths": [480, 760, 1140], "quality": 50 },
+    { "name": "room", "master": "room", "ratio": "3:2", "width": 2048, "widths": [800, 1400, 2048], "quality": 54 }
+  ]
+}

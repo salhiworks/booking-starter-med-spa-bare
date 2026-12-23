@@ -1,0 +1,72 @@
+/* Every value this design uses. The page's own CSS (site.css) and the booking sheet (booking.css) read them;
+   --accent and its three derived tones are set at run time from the owner's colour (src/lib/accent.ts). */
+:root {
+  /* Page */
+  --paper: #e5e2e3; /* the inside of a shell: cool, never cream */
+  --raised: #f3f1f1;
+  --shell: #a59ea6; /* the clinic's own wall: the first-visit photograph dissolves into it */
+  --serum: #aca8ba; /* the glass under the serum */
+  --ink: #2b1f1a;
+  --soft: #46372f; /* reading text */
+  --muted: #62544d; /* small text: 4.5:1 or more on --paper */
+  --line: #c6bfc3;
+  --dark: #2b1f1a;
+  --on-dark: #f6f1ea; /* the wet highlight */
+  --on-dark-muted: #c9bcb2;
+  --danger: #a3201b;
+
+  --accent: #a9661f;
+  --on-accent: #ffffff;
+  --accent-ink: #81501b;
+  --accent-light: #cf9a5e;
+
+  /* Type */
+  --font-display: 'Bellefair', 'Times New Roman', serif;
+  --font-text: 'Inter Tight Variable', 'Helvetica Neue', Arial, sans-serif;
+  --font-label: var(--font-text);
+
+  /* Shape and rhythm */
+  --radius: 0px;
+  --radius-lg: 0px;
+  --gutter: clamp(1.25rem, 2.8vw, 3.25rem);
+  --strip: 24vw; /* the tall photograph on the centre line; the header's links part around it */
+  --screen: 100svh;
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+
+  /* The booking sheet (booking.css reads only these) */
+  --bk-bg: var(--paper);
+  --bk-ink: var(--ink);
+  --bk-soft: var(--soft);
+  --bk-muted: var(--muted);
+  --bk-line: var(--line);
+  --bk-line-strong: #85777a; /* borders of inputs: 3:1 or more on --bk-field */
+  --bk-field: var(--raised);
+  --bk-wash: color-mix(in srgb, var(--accent) 8%, transparent);
+  --bk-accent: var(--accent);
+  --bk-on-accent: var(--on-accent);
+  --bk-accent-ink: var(--accent-ink);
+  --bk-danger: var(--danger);
+  --bk-head-bg: var(--dark);
+  --bk-head-ink: var(--on-dark);
+  --bk-head-line: var(--dark);
+  --bk-summary-bg: #d3cdd1;
+  --bk-summary-ink: var(--bk-ink);
+  --bk-summary-muted: #57494a;
+  --bk-summary-line: #b7aeb4;
+  --bk-veil: rgb(43 31 26 / 0.6);
+  --bk-radius: var(--radius);
+  --bk-radius-lg: var(--radius-lg);
+  --bk-day-radius: var(--radius);
+  --bk-title-font: var(--font-display);
+  --bk-title-weight: 400;
+  --bk-title-tracking: -0.015em;
+  --bk-title-case: none;
+  --bk-label-font: var(--font-label);
+  --bk-label-weight: 500;
+  --bk-label-size: 0.75rem;
+  --bk-label-case: none;
+  --bk-label-tracking: 0;
+  --bk-aside: 38%; /* split layout: the brand pane's width */
+}
+/* The demo bar stands on the first screen: the composition ends above it. */
+:root:has(.bdock) { --screen: calc(100svh - 4.75rem); }
