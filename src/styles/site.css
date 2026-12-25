@@ -286,3 +286,43 @@ section { position: relative; }
   .sheet .summary { padding: 1.5rem; }
   .sheet .summary__row--treatment dd { font-size: 2rem; }
 }
+
+/* A long business name wraps between its words inside the header on phones; a name that fits on one line looks the same as before. */
+@media (max-width: 767.98px) {
+  .top {
+    transition: background-color 0.35s, min-height 0.35s, margin-bottom 0.35s;
+  }
+
+  .top {
+    height: auto;
+    min-height: 4.5rem;
+  }
+
+  .top__name {
+    flex-shrink: 1000;
+    min-width: min-content;
+    margin-block: -0.25rem;
+    white-space: normal;
+    text-wrap: balance;
+  }
+
+  .top:is(.is-scrolled, .is-open) {
+    min-height: 3.75rem;
+  }
+}
+
+/* The header floats over the hero: when the name makes it taller, the page moves down by the same amount and the strip above the hero takes its color. */
+@media (max-width: 767.98px) {
+  .top {
+    position: sticky;
+    margin-bottom: -4.5rem;
+  }
+
+  .top:is(.is-scrolled, .is-open) {
+    margin-bottom: -3.75rem;
+  }
+
+  #root:has(.hero) {
+    background: linear-gradient(var(--dark) 8rem, transparent 0);
+  }
+}
