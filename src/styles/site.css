@@ -326,3 +326,15 @@ section { position: relative; }
     background: linear-gradient(var(--dark) 8rem, transparent 0);
   }
 }
+
+/* Long business names: src/lib/nameFit.ts marks them on <html>, and each takes the room this header really has. Short names stay as drawn. */
+[data-name] .top__name { line-height: 1.1; }
+[data-name='long'] .top__name { font-size: clamp(1.5625rem, 6.88vw, 1.625rem); }
+@media (min-width: 768px) {
+  [data-name] .top__name { flex-shrink: 1000; min-width: min-content; white-space: normal; text-wrap: balance; }
+  [data-name='long'] .top__name { font-size: 1.34375rem; }
+}
+/* A long name needs the left of the header: the links stand together beside Book. */
+@media (min-width: 1024px) {
+  [data-name] .top__nav { position: static; display: flex; flex: none; gap: clamp(1rem, 1.4vw, 2.25rem); margin-inline: auto clamp(1rem, 1.4vw, 2.25rem); }
+}
